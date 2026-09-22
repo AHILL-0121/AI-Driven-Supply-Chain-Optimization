@@ -1,0 +1,16 @@
+# Ignore markdown files by default, but keep the ones that matter (L3).
+*.md
+!README.md
+
+/sample-data
+*.csv
+*.xlsx
+
+# --- Environment / secrets ---
+.env
+.env.*
+!.env.example
+
+# --- n8n local runtime (Docker) ---
+.n8n/
+n8n_data/
